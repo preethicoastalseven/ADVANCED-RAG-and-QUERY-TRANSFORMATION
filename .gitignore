@@ -1,8 +1,0 @@
-﻿.env
-.dist/.env
-.venv/
-__pycache__/
-*.pyc
-
-sample.py
-sample2.py
