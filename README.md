@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI-Chatbot-using-Groq-API
 A beginner-friendly AI chatbot built using Python and the Groq API. This project uses the OpenAI GPT-OSS-120B model to generate intelligent responses and answer Python programming questions.
 A simple interactive AI chatbot developed using Python and the Groq API. This chatbot uses the **GPT-OSS-120B** model to answer Python programming questions in simple and understandable 3-line explanations.
@@ -142,3 +143,7 @@ Created as part of my Generative AI learning journey.
 **Project:** Python AI Chatbot using Groq API
 
 **Domain:** Generative AI | Python | Large Language Models
+=======
+# ADVANCED-RAG-and-QUERY-TRANSFORMATION
+An Advanced Retrieval-Augmented Generation (RAG) system built using Python, LangChain, Groq LLM, Sentence Transformers, and Qdrant. Implements multiple query transformation and retrieval strategies, including Query Rewriting, Step-Back Prompting, Query Decomposition, Multi-Query Retrieval, RAG Fusion (Reciprocal Rank Fusion)
+>>>>>>> 73b4458d38c38dd1533dd7acccc933ad18af083e
